@@ -120,5 +120,13 @@
       "created_at": 1797213482847,
       "updated_at": 1797213482847
     }
+  },
+  "clients": {
+    "8573912053": {
+      "name": "Houdd",
+      "username": "Higy",
+      "platform": "Pr.Social",
+      "generated_id": "LD14FR"
+    }
   }
 }
