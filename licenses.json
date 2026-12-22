@@ -352,9 +352,11 @@
     },
     "680916": {
       "active": true,
-      "expires_at": 1797728901246,
-      "created_at": 1797692901246,
-      "updated_at": 1797692901246
+      "expires_at": 1798537724384,
+      "created_at": 1797932924384,
+      "updated_at": 1797932924384,
+      "slot": 1,
+      "device_id": ""
     },
     "0760426": {
       "active": true,
