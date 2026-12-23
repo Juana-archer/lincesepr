@@ -651,6 +651,14 @@
       "updated_at": 1797982686634,
       "slot": 5,
       "device_id": "8637d6c81c7c46b5"
+    },
+    "8987796": {
+      "active": true,
+      "expires_at": 1800619391473,
+      "created_at": 1798027391473,
+      "updated_at": 1798027391473,
+      "slot": 3,
+      "device_id": ""
     }
   }
 }
