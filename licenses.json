@@ -776,9 +776,9 @@
       "active": true,
       "expires_at": 1798321058930,
       "created_at": 1798285058930,
-      "updated_at": 1798285058930,
+      "updated_at": 1798285238378,
       "slot": 1,
-      "device_id": ""
+      "device_id": "cf62de80b9e03209"
     }
   }
 }
