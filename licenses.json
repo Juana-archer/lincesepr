@@ -923,6 +923,14 @@
       "updated_at": 1798741434868,
       "slot": 1,
       "device_id": ""
+    },
+    "EZV45E54": {
+      "active": true,
+      "expires_at": 2461150107849,
+      "created_at": 1798807707849,
+      "updated_at": 1798807707849,
+      "slot": 1,
+      "device_id": ""
     }
   }
 }
